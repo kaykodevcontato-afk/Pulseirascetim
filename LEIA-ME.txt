@@ -1,0 +1,27 @@
+MY BRACELET — Landing page demonstrativa
+
+COMO ABRIR
+1. Extraia o ZIP.
+2. Abra a pasta my_bracelet.
+3. Clique duas vezes em index.html ou abra com seu navegador.
+
+ARQUIVOS
+- index.html: estrutura da loja
+- style.css: identidade visual e responsividade
+- app.js: produtos, personalizador, carrinho e WhatsApp
+- assets/: fotos de referência enviadas na conversa
+
+ANTES DE PUBLICAR
+1. Abra app.js.
+2. Troque WHATSAPP_NUMBER pelo número comercial, com código do país e DDD, somente números.
+   Exemplo: 5587991234567
+3. Revise os preços e os produtos no array "products" no início de app.js.
+4. Troque as fotos de exemplo pelas fotos reais de cada modelo.
+5. Publique a pasta em Cloudflare Pages, GitHub Pages ou hospedagem estática.
+
+OBSERVAÇÕES
+- Os preços são ilustrativos.
+- O carrinho usa localStorage no navegador do cliente.
+- Esta versão não possui banco de dados nem painel administrativo com login.
+- O pedido é montado e enviado pelo WhatsApp; o pagamento e a entrega são confirmados pela loja.
+- As imagens repetidas no catálogo são apenas imagens de demonstração.
